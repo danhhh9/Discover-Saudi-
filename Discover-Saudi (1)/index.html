@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>اكتشف السعودية</title>
+  <link rel="stylesheet" href="maincss.css">
+</head>
+<body class="main-page">
+
+  <header class="site-header">
+    <a class="brand" href="index.html">اكتشف السعودية</a>
+    <nav>
+      <ul>
+        <li><a href="index.html" class="active">الرئيسية</a></li>
+        <li><a href="west.html">المنطقة الغربية</a></li>
+        <li><a href="north.html">المنطقة الشمالية</a></li>
+        <li><a href="east.html">المنطقة الشرقية</a></li>
+        <li><a href="south.html">المنطقة الجنوبية</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero" style="background-image: linear-gradient(rgba(10,40,31,.45), rgba(10,40,31,.75)), url('images/KSA.jpg')">
+    <h1>أهلاً بكم</h1>
+    <p dir="ltr" lang="en">Explore the beauty of Saudi Arabia, from its coasts and deserts to its mountains and historic towns.</p>
+  </section>
+
+  <main class="container">
+
+
+    <div class="card">
+      <p>للمزيد من المعلومات السياحية عن المملكة:</p>
+      <a class="btn" href="https://www.visitsaudi.com" target="_blank">زيارة الموقع الرسمي للسياحة</a>
+    </div>
+
+    <div class="card">
+      <h2>إعداد</h2>
+      <ul>
+        <li>دانه مذكر المطيري - <a href="index.html">الصفحة الرئيسية</a></li>
+      </ul>
+    </div>
+
+    <section class="contact">
+      <h2>تواصل معنا</h2>
+      <p>نسعد باستقبال استفساراتكم وآرائكم</p>
+
+      <form id="contactForm" onsubmit="myFunction()">
+
+        <label>الاسم الكامل</label>
+        <input type="text" name="name" placeholder="اكتبي اسمك" required>
+
+        <label>البريد الإلكتروني</label>
+        <input type="email" name="email" placeholder="example@gmail.com" required>
+
+        <label>رقم الجوال</label>
+        <input type="tel" name="phone" placeholder="05xxxxxxxx" required>
+
+        <label>الموضوع</label>
+        <input type="text" name="subject" placeholder="موضوع الرسالة" required>
+
+        <label>المدينة</label>
+        <input type="text" name="city" placeholder="مدينتك" required>
+
+        <label>نوع الاستفسار</label>
+        <select name="type" required>
+          <option value="">اختاري نوع الاستفسار</option>
+          <option value="معلومات">معلومات عن المناطق</option>
+          <option value="اقتراح">اقتراح</option>
+          <option value="استفسار">استفسار آخر</option>
+        </select>
+
+        <label>الرسالة</label>
+        <textarea name="message" placeholder="اكتبي رسالتك هنا" required></textarea>
+
+        <button type="submit">إرسال</button>
+
+      </form>
+    </section>
+
+  
+  </main>
+
+  <footer>
+    <p>اكتشف السعودية</p>
+  </footer>
+  <script>
+    function myFunction() {
+      alert("تم إرسال رسالتك بنجاح!");
+    }
+  </script>
+</body>
+</html>

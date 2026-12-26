@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>المنطقة الجنوبية</title>
+  <link rel="stylesheet" href="maincss.css">
+</head>
+<body class="south-page">
+
+  <header class="site-header">
+    <a class="brand" href="index.html">اكتشف السعودية</a>
+    <nav>
+      <ul>
+        <li><a href="index.html">الرئيسية</a></li>
+        <li><a href="west.html">المنطقة الغربية</a></li>
+        <li><a href="north.html">المنطقة الشمالية</a></li>
+        <li><a href="east.html">المنطقة الشرقية</a></li>
+        <li><a href="south.html" class="active">المنطقة الجنوبية</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero" style="background-image: linear-gradient(rgba(10,40,31,.45), rgba(10,40,31,.75)), url('images/faifa.png')">
+    <h1>المنطقة الجنوبية</h1>
+  </section>
+
+  <main class="container">
+<section>
+<img class="region-map" src="images/MantiqahJanubiyah.png" alt="خريطة المنطقة الجنوبية">
+</section>
+<section>
+<div class="table-wrap"><table class="info-table">
+        
+        <tr class="row-standard">
+          <td class="col-label">مقدمة عن المنطقة</td>
+          <td class="col-content">
+            <p> واحدة من أغنى المناطق تنوعاً في الجغرافيا، والمناخ، والثقافة، والتاريخ <br>تضم المنطقة الجنوبية أربع مناطق إدارية رئيسية، هي:</p>
+            <ul class="regions-list">
+              <li>منطقة عسير </li>
+              <li>منطقة الباحة </li>
+              <li>منطقة نجران </li>
+              <li>منطقة جازان </li>
+            </ul>
+          </td>
+        </tr>
+
+        <tr class="row-standard">
+          <td class="col-label">جغرافيا المنطقة</td>
+          <td class="col-content" id="geography-cell">
+            1- تقع في الجنوب والجنوب الغربي للمملكة العربية السعودية.<br>
+            2- يحدها من الجنوب والجنوب الغربي الجمهورية اليمنية.<br>
+            3- تمتد غرباً على طول ساحل البحر الأحمر، وتتداخل شرقاً مع أطراف صحراء الربع الخالي.
+            <p> تنقسم الجغرافيا في المنطقة الجنوبية إلى عدة نطاقات تضاريسية متوازية من الغرب إلى الشرق:</p>   
+            <ul class="regions-list">
+              <li>السهول الساحلية (تهامة) </li>
+              <li>جبال السروات (المرتفعات الجبلية)</li>
+              <li>صحراء الربع الخالي</li>
+            </ul>
+          </td>
+        </tr>
+
+        <tr class="row-standard">
+          <td class="col-label">مناخ المنطقة </td>
+          <td class="col-content" id="weather-cell">
+            • المرتفعات الجبلية (جبال السروات مثل عسير والباحة): يسودها مناخ معتدل ورطب في الصيف، حيث لا تتجاوز درجات الحرارة 25 درجة مئوية مع هطول أمطار موسمية وانتشار الضباب. أما في الشتاء، فتصبح الأجواء باردة إلى شديدة البرودة مع احتمالية تساقط الثلوج على القمم العالية.<br>
+            • المناطق الساحلية (تهامة وجازان): تتميز بصيف حار ورطب تتراوح فيه درجات الحرارة العظمى بين 35 و36 درجة مئوية أو أكثر. في المقابل، يصبح الطقس دافئاً ولطيفاً خلال فصل الشتاء.<br>
+            • المناطق الصحراوية الداخلية (مثل نجران والأجزاء الشرقية): يسودها مناخ صحراوي جاف. ترتفع فيه درجات الحرارة صيفاً، بينما تنخفض بشكل ملحوظ خلال ليالي الشتاء لتصبح باردة.
+          </td>
+        </tr>
+
+        <tr class="row-standard">
+          <td class="col-label">المدن و المحافظات</td>
+          <td class="col-content">
+            <div class="select-wrapper">
+              <select class="region-select" id="cities-select" aria-label="اختر المنطقة للمدن والمحافظات">
+                <option value="" selected>اختر المنطقة</option>
+                <option value="1">منطقة عسير </option>
+                <option value="2">منطقة الباحة</option>
+                <option value="3">منطقة جازان</option>
+                <option value="4">منطقة نجران</option>
+              </select>
+              <div id="cities-result" class="dynamic-info"></div>
+            </div>
+          </td>
+        </tr>
+
+        <tr class="row-tall">
+          <td class="col-label">السياحة للمنطقة</td>
+          <td class="col-content" id="tourism-cell">تضم منتزهات طبيعية، قلاعاً تاريخية، ووجهات سياحية جبلية.<p>• المرتفعات الجبلية (أبها، النماص، الباحة). يُعد فصلا الربيع والصيف (من مايو إلى سبتمبر) الوقت الأمثل للزيارة حيث تكون الأجواء معتدلة وماطرة، ونادراً ما تتجاوز الحرارة 25 درجة مئوية.
+• المناطق الساحلية والسهول (جازان، فرسان، تهامة، نجران). يُفضل زيارتها في فصل الشتاء والربيع (من نوفمبر إلى مارس) للاستمتاع بالأجواء الدافئة والمعتدلة بعيداً عن رطوبة الصيف.</p></td>
+        </tr>
+
+        <tr class="row-tall">
+          <td class="col-label">جدول للفعاليات</td>
+          <td class="col-content">
+            <div class="events-top-bar">
+              <select class="region-select" id="events-select" aria-label="اختر المنطقة">
+                <option value="" selected>اختر المنطقة</option>
+                <option value="asir">منطقة عسير</option>
+                <option value="baha">منطقة الباحة</option>
+                <option value="jazan">منطقة جازان</option>
+                <option value="najran">منطقة نجران</option>
+              </select>
+              <span id="festival-title" class="festival-name"></span>
+            </div>
+
+            <div class="cards-grid">
+              <div class="event-column">
+                <div class="col-header">تراث / سياحة</div>
+                <div class="col-box" id="box-heritage">...</div>
+              </div>
+              <div class="event-column">
+                <div class="col-header">ترفيه</div>
+                <div class="col-box" id="box-entertainment">...</div>
+              </div>
+              <div class="event-column">
+                <div class="col-header">إطلالة</div>
+                <div class="col-box" id="box-view">...</div>
+              </div>
+              <div class="event-column">
+                <div class="col-header">مطعم</div>
+                <div class="col-box" id="box-restaurant">...</div>
+              </div>
+              <div class="event-column">
+                <div class="col-header">كوفي</div>
+                <div class="col-box" id="box-cafe">...</div>
+              </div>
+              <div class="event-column">
+                <div class="col-header">فندق / سكن</div>
+                <div class="col-box" id="box-hotel">...</div>
+              </div>
+            </div>
+          </td>
+        </tr>
+
+      </table></div>
+</section>
+<div class="center">
+<button type="button" class="book-btn" id="book-ticket-btn">احجز التذكرة</button>
+</div>
+  </main>
+
+  <footer>
+    <p>اكتشف السعودية</p>
+  </footer>
+  <script>
+    const citiesData = {
+      "1": `
+        <ul class="cities-cards-list">
+          <li><span>أبها</span><img src="images/abha.jpg" alt="أبها"></li>
+          <li><span>تنومة</span><img src="images/tnomah.png" alt="تنومة"></li>
+          <li><span>النماص</span><img src="images/namas.png" alt="النماص"></li>
+          <li><span>رجال ألمع</span><img src="images/rjal.png" alt="رجال ألمع"></li>
+        </ul>
+      `,
+      "2": `
+        <ul class="cities-cards-list">
+          <li><span>الباحة</span><img src="images/baha.png" alt="الباحة"></li>
+          <li><span>بلجرشي</span><img src="images/baljurashi.png" alt="بلجرشي"></li>
+          <li><span>المندق</span><img src="images/almndaq.png" alt="المندق"></li>
+        </ul>
+      `,
+      "3": `
+        <ul class="cities-cards-list">
+          <li><span>جازان</span><img src="images/jazan.png" alt="جازان"></li>
+          <li><span>فيفا</span><img src="images/faifa.png" alt="فيفا"></li>
+          <li><span>جزر فرسان</span><img src="images/farasan.png" alt="جزر فرسان"></li>
+        </ul>
+      `,
+      "4": `
+        <ul class="cities-cards-list">
+          <li><span>نجران</span><img src="images/najran.png" alt="نجران"></li>
+          <li><span>شرورة</span><img src="images/sharurah.png" alt="شرورة"></li>
+        </ul>
+      `
+    };
+
+    const regionsEventsInfo = {
+      "asir": {
+        festival: "مهرجان صيف عسير - يبدأ 15 يوليو",
+        heritage: "قرية رجال ألمع التراثية",
+        entertainment: "تلفريك السودة والحبلة",
+        view: "مطل الجبل الأخضر وحديقة أبو خيال",
+        restaurant: "مطعم جوري إيليت",
+        cafe: "مقهى لاسين",
+        hotel: "فندق سيتادينز أبها"
+      },
+      "baha": {
+        festival: "مهرجان صيف الباحة وغابة رغدان - يبدأ 20 يوليو",
+        heritage: "قرية ذي عين الأثرية",
+        entertainment: "غابة رغدان",
+        view: "منتزه الأمير حسام (القيم)",
+        restaurant: "مطعم لاتينو",
+        cafe: "كولتشر كافيه",
+        hotel: "فندق مدينة السحاب"
+      },
+      "jazan": {
+        festival: "مهرجان المانجو والفل - يبدأ 10 مايو",
+        heritage: "قرية القصار التراثية (فرسان)",
+        entertainment: "رحلات الغوص والصيد (فرسان)",
+        view: "جبال فيفاء",
+        restaurant: "مطعم كايا (Kaya)",
+        cafe: "مقاهي الواجهة البحرية",
+        hotel: "فندق نوفوتيل جازان"
+      },
+      "najran": {
+        festival: "مهرجان الحمضيات والاستثمار - يبدأ 5 يناير",
+        heritage: "قصر الإمارة التاريخي",
+        entertainment: "منتزه الملك فهد (غابة سقام)",
+        view: "جبل رعوم",
+        restaurant: "مطعم مكان الهندي",
+        cafe: "فيرا بيسترو (Fira Bistro)",
+        hotel: "فندق ميرادا البنفسجي"
+      }
+    };
+
+    document.getElementById('cities-select').addEventListener('change', function () {
+      const resultBox = document.getElementById('cities-result');
+      resultBox.innerHTML = this.value ? citiesData[this.value] : "";
+    });
+
+    document.getElementById('events-select').addEventListener('change', function () {
+      const data = regionsEventsInfo[this.value];
+      if (data) {
+        document.getElementById('festival-title').textContent = data.festival;
+        document.getElementById('box-heritage').textContent = data.heritage;
+        document.getElementById('box-entertainment').textContent = data.entertainment;
+        document.getElementById('box-view').textContent = data.view;
+        document.getElementById('box-restaurant').textContent = data.restaurant;
+        document.getElementById('box-cafe').textContent = data.cafe;
+        document.getElementById('box-hotel').textContent = data.hotel;
+      } else {
+        document.getElementById('festival-title').textContent = "";
+        document.getElementById('box-heritage').textContent = "...";
+        document.getElementById('box-entertainment').textContent = "...";
+        document.getElementById('box-view').textContent = "...";
+        document.getElementById('box-restaurant').textContent = "...";
+        document.getElementById('box-cafe').textContent = "...";
+        document.getElementById('box-hotel').textContent = "...";
+      }
+    });
+
+    document.getElementById('book-ticket-btn').addEventListener('click', function () {
+     window.open("https://www.saudia.com/ar-SA", "_blank");
+    });
+  </script>
+</body>
+</html>
